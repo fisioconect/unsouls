@@ -383,3 +383,14 @@ strong, b { color: #f0e6cf; font-weight: 600; }
 .lupa p { margin: 0; color: var(--texto); }
 @media (max-width: 1000px) { .prints { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 680px) { .prints { grid-template-columns: 1fr; } }
+
+/* Regiões: cada uma baixa o wallpaper grande */
+.regiao { display: block; color: inherit; text-decoration: none; }
+.baixar-wall {
+  position: absolute; top: 10px; right: 10px; padding: 5px 10px; font-family: var(--titulo); font-size: 12px; letter-spacing: .06em;
+  color: var(--ouro-claro); background: #000b; border: 1px solid var(--borda); opacity: 0; transform: translateY(-4px); transition: opacity .3s, transform .3s;
+}
+.regiao:hover .baixar-wall, .regiao:focus-visible .baixar-wall { opacity: 1; transform: none; }
+.regiao:focus-visible figure { outline: 2px solid var(--ouro); }
+/* No celular não existe "passar o mouse": o selo fica sempre visível. */
+@media (hover: none) { .baixar-wall { opacity: 1; transform: none; } }
