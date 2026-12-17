@@ -1,5 +1,22 @@
 # Balance Patches — Un-Souls
 
+## Balance Patch · v1.4.0-beta
+_17 de dezembro de 2026_
+
+### Mapas de Fim de Jogo & XP
+- [BUFF] **Cidadela do Eclipse (R4+):** monstros comuns e elites ficaram bem mais resistentes e letais (`Sentinela do Crepúsculo`: 9.600 → 24.000 HP · 320 → 680 ATQ; `Arcanista do Eclipse`: 10.400 → 26.500 HP · 355 → 740 ATQ; `Executor do Eclipse`: 34.000 → 78.000 HP · 530 → 1.100 ATQ), com XP elevada (+43% a +48%) para recompensar grupos R4–R6.
+- [BUFF] **Abismo das Cinzas (R3+):** `Brasa Abissal`, `Cavaleiro das Cinzas` e `Colosso de Escória` reforçados em Vida, Ataque, Defesa e XP (+26% a +31% XP).
+
+### Combate, Crítico & Buffs
+- [AJUSTE] **Teto de Crítico:** chance crítica base limitada a **85%** (podendo subir até 95% com buffs de combate), corrigindo valores inflados acima de 100% na tela de atributos.
+- [AJUSTE] **Buffs Defensivos:** redução de dano de habilidades defensivas limitada a **65%**, evitando invulnerabilidade em níveis altos de maestria.
+- [BUFF] **Poções de Fim de Jogo:** novas **Poção de Vida Suprema** (+2.500 + 35% HP máx.) e **Poção de Mana Suprema** (+1.500 + 35% MP máx.) para acompanhar os valores de vida/mana nos ciclos R2–R6.
+
+### Economia & Chaves
+- [AJUSTE] **Fragmentos de Chave:** chaves de Fenda e Maré deixam de cair prontas de monstros e passam a cair como **Fragmentos de Chave**, forjados no Dorian com **Fragmentos de Memória** (dando uso contínuo aos fragmentos acumulados).
+
+---
+
 ## Balance Patch · v1.3.1-beta
 _17 de dezembro de 2026_
 
