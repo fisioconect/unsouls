@@ -25,11 +25,15 @@
   }
   function inline(s) {
     return escapeHtml(s)
+      .replace(/\[BUFF\]/g, '<span class="tag tag-buff">BUFF</span>')
+      .replace(/\[NERF\]/g, '<span class="tag tag-nerf">NERF</span>')
+      .replace(/\[AJUSTE\]/g, '<span class="tag tag-ajuste">AJUSTE</span>')
       .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
       .replace(/`([^`]+)`/g, "<code>$1</code>")
-      .replace(/(^|[\s(])\*([^*]+)\*/g, "$1<em>$2</em>");
+      .replace(/(^|[\s(])\*([^*]+)\*/g, "$1<em>$2</em>")
+      .replace(/(^|[\s(])_([^_]+)_/g, "$1<em>$2</em>");
   }
-  // Markdown simples das notas (títulos, listas, negrito e código).
+  // Markdown simples das notas (títulos, listas, negrito, código e selos [BUFF]/[NERF]/[AJUSTE]).
   function renderNotes(md) {
     var html = [], inList = false, para = [];
     function flushPara() { if (para.length) { html.push("<p>" + inline(para.join(" ")) + "</p>"); para = []; } }
@@ -50,6 +54,21 @@
     });
     flushPara(); closeList();
     return html.join("");
+  }
+
+  function addCollapseIfTall(art) {
+    var notes = art.querySelector(".versao-notas");
+    if (notes && notes.scrollHeight > 320) {
+      notes.classList.add("recolhida");
+      var btn = document.createElement("button");
+      btn.className = "versao-mais";
+      btn.textContent = "Ver tudo";
+      btn.onclick = function () {
+        var closed = notes.classList.toggle("recolhida");
+        btn.textContent = closed ? "Ver tudo" : "Mostrar menos";
+      };
+      art.appendChild(btn);
+    }
   }
 
   function showReleases(list) {
@@ -84,28 +103,79 @@
 
     box.innerHTML = "";
     releases.forEach(function (r, i) {
+      var body = r.body || "Sem notas.";
+      var hasBalance = /balance\s*patch|\[BUFF\]|\[NERF\]|\[AJUSTE\]/i.test(body);
       var art = document.createElement("article");
       art.className = "versao";
       art.innerHTML =
         '<div class="versao-cabeca"><h3>' + escapeHtml(r.name || r.tag_name) +
         (i === 0 ? '<span class="versao-selo">ATUAL</span>' : "") +
+        (hasBalance ? '<span class="versao-selo versao-selo-balance">BALANCE</span>' : "") +
         '</h3><span class="versao-data">' + dataBR(r.published_at) + "</span></div>" +
-        '<div class="versao-notas">' + renderNotes(r.body || "Sem notas.") + "</div>";
+        '<div class="versao-notas">' + renderNotes(body) + "</div>";
       box.appendChild(art);
-      var notes = art.querySelector(".versao-notas");
-      if (notes.scrollHeight > 320) {
-        notes.classList.add("recolhida");
-        var btn = document.createElement("button");
-        btn.className = "versao-mais";
-        btn.textContent = "Ver tudo";
-        btn.onclick = function () {
-          var closed = notes.classList.toggle("recolhida");
-          btn.textContent = closed ? "Ver tudo" : "Mostrar menos";
-        };
-        art.appendChild(btn);
-      }
+      addCollapseIfTall(art);
     });
   }
+
+  function showBalance(md) {
+    var box = document.getElementById("balance-lista");
+    if (!box) return;
+    var entries = [];
+    var current = null;
+    md.replace(/\r/g, "").split("\n").forEach(function (line) {
+      var m = line.match(/^##\s+(.*)$/);
+      if (m) {
+        current = { title: m[1].trim(), date: "", lines: [] };
+        entries.push(current);
+        return;
+      }
+      if (!current) return;
+      var dm = !current.date && current.lines.length === 0 && line.trim().match(/^_([^_]+)_$/);
+      if (dm) { current.date = dm[1].trim(); return; }
+      current.lines.push(line);
+    });
+    if (!entries.length) {
+      box.innerHTML = '<p class="carregando">Nenhum balance patch publicado ainda.</p>';
+      return;
+    }
+    box.innerHTML = "";
+    entries.forEach(function (e, i) {
+      var art = document.createElement("article");
+      art.className = "versao versao-balance";
+      art.innerHTML =
+        '<div class="versao-cabeca"><h3>' + escapeHtml(e.title) +
+        (i === 0 ? '<span class="versao-selo versao-selo-balance">MAIS RECENTE</span>' : "") +
+        '</h3><span class="versao-data">' + escapeHtml(e.date) + "</span></div>" +
+        '<div class="versao-notas">' + renderNotes(e.lines.join("\n")) + "</div>";
+      box.appendChild(art);
+      addCollapseIfTall(art);
+    });
+  }
+
+  // Abas da seção Novidades (Notas de Atualização / Balance Patch)
+  each(".novidades-abas .aba", function (btn) {
+    btn.addEventListener("click", function () {
+      var target = btn.getAttribute("data-aba");
+      each(".novidades-abas .aba", function (b) {
+        var on = b === btn;
+        b.classList.toggle("ativa", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      var up = document.getElementById("novidades-lista");
+      var bal = document.getElementById("balance-lista");
+      if (up) up.classList.toggle("oculto", target !== "atualizacoes");
+      if (bal) bal.classList.toggle("oculto", target !== "balance");
+    });
+  });
+
+  fetch("balance.md")
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(showBalance)
+    .catch(function () {
+      var box = document.getElementById("balance-lista");
+      if (box) box.innerHTML = '<p class="carregando">Não foi possível carregar as notas de balanceamento agora.</p>';
+    });
 
   if (!repo) {
     document.getElementById("novidades-lista").innerHTML =
@@ -125,4 +195,26 @@
       document.getElementById("novidades-lista").innerHTML =
         '<p class="carregando">Não deu para carregar as novidades agora. Os botões de download continuam funcionando.</p>';
     });
+})();
+
+// Ampliar os prints do jogo ao tocar.
+(function () {
+  "use strict";
+  var figures = document.querySelectorAll(".prints figure");
+  if (!figures.length) return;
+  var box = document.createElement("div");
+  box.className = "lupa";
+  box.innerHTML = '<img alt=""><p></p>';
+  document.body.appendChild(box);
+  function close() { box.classList.remove("aberta"); }
+  box.onclick = close;
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  Array.prototype.forEach.call(figures, function (f) {
+    f.onclick = function () {
+      var img = f.querySelector("img");
+      box.querySelector("img").src = img.getAttribute("data-grande") || img.src;
+      box.querySelector("p").textContent = f.querySelector("figcaption").textContent;
+      box.classList.add("aberta");
+    };
+  });
 })();

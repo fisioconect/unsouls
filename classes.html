@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de classes — Un-Souls</title>
+<meta name="description" content="As 5 classes de Un-Souls: habilidades, atributos, árvore de talentos e segundas classes.">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="pagina-guia">
+
+<header class="topo">
+  <a href="index.html" class="topo-marca"><img src="img/icone.png" alt="" width="32" height="32"> Un-Souls</a>
+  <nav>
+    <a href="index.html#mundo">O mundo</a>
+    <a href="classes.html" aria-current="page">Classes</a>
+    <a href="index.html#galeria">Imagens</a>
+    <a href="index.html#novidades">Novidades</a>
+    <a href="index.html#baixar" class="topo-botao">Baixar</a>
+  </nav>
+</header>
+
+<section class="secao guia-topo">
+  <div class="largura">
+    <h1 class="titulo"><span>Guia de classes</span></h1>
+    <p class="secao-intro">Como as classes funcionam hoje no jogo. Os números saem direto dos dados do jogo.</p>
+
+    <div class="caminho">
+      <div class="caminho-passo"><b>1</b><h3>Sem caminho</h3><p>Do nível 1 ao 100 você joga sem classe e pode usar qualquer arma. Em cada região, um dos cinco amigos te passa uma <strong>Prova</strong> que ensina o estilo dele.</p></div>
+      <div class="caminho-passo"><b>2</b><h3>1º Renascimento</h3><p>No nível <span data-dado="min_level">100</span>, depois de vencer Vharok, você renasce e <strong>escolhe a classe</strong>. Ela define a arma, as habilidades e um bônus fixo. Cada Renascimento dá <span data-dado="stat_points">40</span> pontos de atributo extras.</p></div>
+      <div class="caminho-passo"><b>3</b><h3>Árvore de talentos</h3><p>Ganhe <strong>1 ponto a cada 5 níveis</strong> e mais 3 por Renascimento. Os ramos aumentam seus atributos e liberam habilidades novas, até a <strong>Suprema</strong> de cada classe.</p></div>
+      <div class="caminho-passo"><b>4</b><h3>2ª Classe</h3><p>A partir do <span data-dado="second">R2 e Nv 80</span>, Lyra (Pico dos Ecos) e o Oráculo (Santuário da Fenda) abrem a provação. Cada classe tem <strong>dois caminhos</strong>, com passiva e habilidades próprias.</p></div>
+    </div>
+    <p class="guia-nota">A classe é permanente. A partir do <span data-dado="class_change">4º</span> Renascimento, o Pergaminho da Nova Classe permite trocar uma única vez.</p>
+  </div>
+</section>
+
+<section class="secao secao-escura">
+  <div class="largura">
+    <div class="guia-abas" id="guia-abas" role="tablist"></div>
+    <div id="guia-classe" class="guia-classe"><p class="carregando">Carregando...</p></div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="largura largura-texto">
+    <h2 class="titulo"><span>Custo dos Renascimentos</span></h2>
+    <div class="tabela-rolagem"><table class="tabela" id="tabela-renascer"></table></div>
+    <p class="guia-nota">O Selo do Renascimento cai de chefes e ao concluir as Fendas, e fica preso ao personagem. Os Renascimentos mais altos pedem que você já tenha vencido o nível indicado da Fenda.</p>
+  </div>
+</section>
+
+<footer class="rodape">
+  <img src="img/logo.png" alt="Un-Souls" class="rodape-logo">
+  <p><a href="index.html">Voltar para a página inicial</a> · <a href="index.html#baixar">Baixar o jogo</a></p>
+</footer>
+
+<script src="guia.js"></script>
+</body>
+</html>

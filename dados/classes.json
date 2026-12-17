@@ -1,0 +1,1223 @@
+{
+	"classes": [
+		{
+			"color": "#e89a42",
+			"id": "espadachim",
+			"image": "img/classe_espadachim.jpg",
+			"label": "Espadachim",
+			"mentor": "Leo",
+			"name_f": "Espadachim",
+			"name_m": "Espadachim",
+			"offhand": [
+				"Espada secundária"
+			],
+			"passive": "+10% dano físico e +10% vida máxima",
+			"role": "Corpo a corpo equilibrado (FOR / VIT)",
+			"second_classes": [
+				{
+					"color": "#ff8c42",
+					"id": "mestre_laminas",
+					"image": "img/segunda_mestre_laminas.jpg",
+					"name_f": "Mestra das Lâminas",
+					"name_m": "Mestre das Lâminas",
+					"passive": "+12% vel. de ataque, +8% crítico e +8% dano físico",
+					"role": "Velocidade extrema e combo com 2 espadas",
+					"skills": [
+						{
+							"cooldown": 6.5,
+							"description": "[2ª Classe] Sequência frenética de 6 golpes cortantes.",
+							"icon": "img/hab/furia_gemea.jpg",
+							"id": "furia_gemea",
+							"mana": 20,
+							"name": "Fúria Gêmea",
+							"supreme": false
+						},
+						{
+							"cooldown": 12.0,
+							"description": "[2ª Classe] Tornado de lâminas em grande área com atordoamento.",
+							"icon": "img/hab/furacao_carmesim.jpg",
+							"id": "furacao_carmesim",
+							"mana": 30,
+							"name": "Furacão Carmesim",
+							"supreme": false
+						}
+					]
+				},
+				{
+					"color": "#ffd257",
+					"id": "cavaleiro_eco",
+					"image": "img/segunda_cavaleiro_eco.jpg",
+					"name_f": "Cavaleira do Eco",
+					"name_m": "Cavaleiro do Eco",
+					"passive": "+18% dano físico, +15% vida máxima e +12% defesa",
+					"role": "Poder bruto, resistência e golpe decisivo",
+					"skills": [
+						{
+							"cooldown": 6.0,
+							"description": "[2ª Classe] Golpe colossal concentrado de 340% de dano.",
+							"icon": "img/hab/lamina_juizo.jpg",
+							"id": "lamina_juizo",
+							"mana": 22,
+							"name": "Lâmina do Juízo",
+							"supreme": false
+						},
+						{
+							"cooldown": 24.0,
+							"description": "[2ª Classe] Concede +35% dano e -35% dano recebido por 10s.",
+							"icon": "img/hab/egide_aco.jpg",
+							"id": "egide_aco",
+							"mana": 26,
+							"name": "Égide de Aço",
+							"supreme": false
+						}
+					]
+				}
+			],
+			"skills": [
+				{
+					"cooldown": 6.0,
+					"description": "Gira com a espada e acerta todos ao redor.",
+					"icon": "img/hab/corte_giratorio.jpg",
+					"id": "corte_giratorio",
+					"mana": 12,
+					"name": "Corte Giratório",
+					"supreme": false
+				},
+				{
+					"cooldown": 8.0,
+					"description": "Avança alguns metros e acerta o primeiro inimigo, atordoando por 1 segundo.",
+					"icon": "img/hab/investida.jpg",
+					"id": "investida",
+					"mana": 10,
+					"name": "Investida",
+					"supreme": false
+				},
+				{
+					"cooldown": 5.0,
+					"description": "Golpe único com 250% de dano.",
+					"icon": "img/hab/lamina_firme.jpg",
+					"id": "lamina_firme",
+					"mana": 8,
+					"name": "Lâmina Firme",
+					"supreme": false
+				},
+				{
+					"cooldown": 20.0,
+					"description": "Recebe 40% menos dano por 5 segundos.",
+					"icon": "img/hab/postura_de_guarda.jpg",
+					"id": "postura_de_guarda",
+					"mana": 15,
+					"name": "Postura de Guarda",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Buff único: aumenta seu dano em +25% e velocidade de ataque em +15% por 25 segundos.",
+					"icon": "img/hab/furia_lamina.jpg",
+					"id": "furia_lamina",
+					"mana": 15,
+					"name": "Fúria da Lâmina",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Buff em área: aumenta em +18% o dano de todo o grupo próximo por 25 segundos.",
+					"icon": "img/hab/grito_guerra.jpg",
+					"id": "grito_guerra",
+					"mana": 16,
+					"name": "Grito de Guerra",
+					"supreme": false
+				}
+			],
+			"stat_guide": "Invista principalmente em Força (dano da espada e das habilidades) e Vitalidade (vida e defesa para aguentar frente a frente). Um pouco de Destreza ajuda no crítico.",
+			"tree": {
+				"branches": [
+					"Lâmina Ardente",
+					"Vanguarda",
+					"Maestria Marcial"
+				],
+				"nodes": [
+					{
+						"branch": 0,
+						"desc": "+4% Dano físico por nível.",
+						"max_rank": 5,
+						"name": "Fio Afiado",
+						"tier": 1
+					},
+					{
+						"branch": 0,
+						"desc": "+5% poder das skills de Espadachim por nível.",
+						"max_rank": 5,
+						"name": "Fúria de Aço",
+						"tier": 2
+					},
+					{
+						"branch": 0,
+						"desc": "Desbloqueia a Suprema [Lâmina do Eco] + +6% Dano físico e +3% Crítico por nível.",
+						"max_rank": 3,
+						"name": "Lâmina do Eco",
+						"skill": {
+							"cooldown": 14.0,
+							"description": "Suprema: libera um tornado de lâminas espectrais em grande área, causando dano massivo de Força e atordoando todos os inimigos por 1,5 s.",
+							"icon": "img/hab/lamina_do_eco.jpg",
+							"id": "lamina_do_eco",
+							"mana": 28,
+							"name": "Lâmina do Eco",
+							"supreme": true
+						},
+						"tier": 3
+					},
+					{
+						"branch": 1,
+						"desc": "+4% Vida máxima por nível.",
+						"max_rank": 5,
+						"name": "Corpo de Ferro",
+						"tier": 1
+					},
+					{
+						"branch": 1,
+						"desc": "Desbloqueia a skill ativa [Onda Cortante] + +4% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Onda Cortante",
+						"skill": {
+							"cooldown": 6.0,
+							"description": "Lança uma onda crescente de aço à frente, cortando todos os inimigos em linha até 9 metros.",
+							"icon": "img/hab/onda_cortante.jpg",
+							"id": "onda_cortante",
+							"mana": 14,
+							"name": "Onda Cortante",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 1,
+						"desc": "+7% Vida máxima e +6% Defesa por nível.",
+						"max_rank": 3,
+						"name": "Juramento Inquebrável",
+						"tier": 3
+					},
+					{
+						"branch": 2,
+						"desc": "+3% Velocidade de ataque por nível.",
+						"max_rank": 5,
+						"name": "Ritmo de Duelo",
+						"tier": 1
+					},
+					{
+						"branch": 2,
+						"desc": "Desbloqueia a skill ativa [Dança de Aço] + +5% Mana e +2% Crítico por nível.",
+						"max_rank": 5,
+						"name": "Dança de Aço",
+						"skill": {
+							"cooldown": 7.0,
+							"description": "Sequência frenética de 5 cortes rápidos com a espada no alvo à frente.",
+							"icon": "img/hab/danca_de_aco.jpg",
+							"id": "danca_de_aco",
+							"mana": 16,
+							"name": "Dança de Aço",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 2,
+						"desc": "+5% Vel. ataque e +6% poder das skills por nível.",
+						"max_rank": 3,
+						"name": "Tempestade de Lâminas",
+						"tier": 3
+					}
+				]
+			},
+			"weapons": [
+				"Espada"
+			]
+		},
+		{
+			"color": "#52e078",
+			"id": "elfa",
+			"image": "img/classe_elfa.jpg",
+			"label": "Elfa",
+			"mentor": "Arina",
+			"name_f": "Elfa",
+			"name_m": "Elfo",
+			"offhand": [
+				"Flechas"
+			],
+			"passive": "+8% velocidade de ataque, +3% crítico e 45% de economia de flechas",
+			"role": "Dano à distância e controle (DES / MEN)",
+			"second_classes": [
+				{
+					"color": "#4be890",
+					"id": "guardia_seiva",
+					"image": "img/segunda_guardia_seiva.jpg",
+					"name_f": "Guardiã da Seiva",
+					"name_m": "Guardião da Seiva",
+					"passive": "+25% curas, +18% mana máxima e +12% dano mágico",
+					"role": "Domínio da natureza, curas e controle de grupo",
+					"skills": [
+						{
+							"cooldown": 13.0,
+							"description": "[2ª Classe] Chão vivo por 5s que cura aliados e fere inimigos.",
+							"icon": "img/hab/bosque_sagrado.jpg",
+							"id": "bosque_sagrado",
+							"mana": 28,
+							"name": "Bosque Sagrado",
+							"supreme": false
+						},
+						{
+							"cooldown": 11.0,
+							"description": "[2ª Classe] Prende inimigos numa área ampla por 3,5s com dano alto.",
+							"icon": "img/hab/vortice_espinhos.jpg",
+							"id": "vortice_espinhos",
+							"mana": 26,
+							"name": "Vórtice de Espinhos",
+							"supreme": false
+						}
+					]
+				},
+				{
+					"color": "#6cf0ff",
+					"id": "cacadora_astral",
+					"image": "img/segunda_cacadora_astral.jpg",
+					"name_f": "Caçadora Astral",
+					"name_m": "Caçador Astral",
+					"passive": "+15% dano de arco, +10% crítico e +10% vel. de ataque",
+					"role": "Arqueira de longo alcance com crítico devastador",
+					"skills": [
+						{
+							"cooldown": 5.5,
+							"description": "[2ª Classe] Disparo astral perfurante de 280% de dano em linha (14m).",
+							"icon": "img/hab/flecha_estelar.jpg",
+							"id": "flecha_estelar",
+							"mana": 22,
+							"name": "Flecha Estelar",
+							"supreme": false
+						},
+						{
+							"cooldown": 12.0,
+							"description": "[2ª Classe] Dispara leque de 9 flechas astrais perfurantes.",
+							"icon": "img/hab/chuva_astral.jpg",
+							"id": "chuva_astral",
+							"mana": 32,
+							"name": "Chuva Astral",
+							"supreme": false
+						}
+					]
+				}
+			],
+			"skills": [
+				{
+					"cooldown": 3.0,
+					"description": "Uma flecha mágica de espinho que atravessa todos os inimigos em linha. Não gasta flechas da bolsa: custa mana.",
+					"icon": "img/hab/flecha_de_espinho.jpg",
+					"id": "flecha_de_espinho",
+					"mana": 10,
+					"name": "Flecha de Espinho",
+					"supreme": false
+				},
+				{
+					"cooldown": 10.0,
+					"description": "Raízes saem do chão e prendem os inimigos na área por 2,5 segundos.",
+					"icon": "img/hab/raizes.jpg",
+					"id": "raizes",
+					"mana": 18,
+					"name": "Raízes",
+					"supreme": false
+				},
+				{
+					"cooldown": 12.0,
+					"description": "Pétalas cortantes caem numa área por 3 segundos, ferindo quem estiver dentro.",
+					"icon": "img/hab/chuva_de_petalas.jpg",
+					"id": "chuva_de_petalas",
+					"mana": 22,
+					"name": "Chuva de Pétalas",
+					"supreme": false
+				},
+				{
+					"cooldown": 14.0,
+					"description": "Cura você e o seu grupo por perto a cada segundo por 5 segundos. Fora de grupo (solo), a auto-cura é 65% mais forte!",
+					"icon": "img/hab/seiva.jpg",
+					"id": "seiva",
+					"mana": 20,
+					"name": "Seiva",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Aumenta em +22% o dano físico e de destreza seu e dos aliados próximos por 30 segundos.",
+					"icon": "img/hab/bencao_forca.jpg",
+					"id": "bencao_forca",
+					"mana": 16,
+					"name": "Bênção de Força",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Aumenta em +28% a resistência contra golpes sua e dos aliados próximos por 30 segundos.",
+					"icon": "img/hab/bencao_resistencia.jpg",
+					"id": "bencao_resistencia",
+					"mana": 16,
+					"name": "Bênção de Resistência",
+					"supreme": false
+				}
+			],
+			"stat_guide": "Foque em Destreza (aumenta dano do arco, crítico e velocidade de disparo). Coloque Mente para sustentar Chuva de Pétalas/Seiva e um pouco de Vitalidade para sobreviver.",
+			"tree": {
+				"branches": [
+					"Tiro Preciso",
+					"Floresta Viva",
+					"Vento & Agilidade"
+				],
+				"nodes": [
+					{
+						"branch": 0,
+						"desc": "+4% Dano de Destreza (arcos) por nível.",
+						"max_rank": 5,
+						"name": "Olho de Águia",
+						"tier": 1
+					},
+					{
+						"branch": 0,
+						"desc": "+2.5% Crítico e +4% poder das skills por nível.",
+						"max_rank": 5,
+						"name": "Pontas de Espinho",
+						"tier": 2
+					},
+					{
+						"branch": 0,
+						"desc": "Desbloqueia a Suprema [Tempestade Esmeralda] + +7% Dano de arco e +4% Crítico por nível.",
+						"max_rank": 3,
+						"name": "Tempestade Esmeralda",
+						"skill": {
+							"cooldown": 13.0,
+							"description": "Suprema: dispara um leque de 7 flechas mágicas perfurantes em cone largo (não gasta flechas da bolsa).",
+							"icon": "img/hab/tempestade_esmeralda.jpg",
+							"id": "tempestade_esmeralda",
+							"mana": 28,
+							"name": "Tempestade Esmeralda",
+							"supreme": true
+						},
+						"tier": 3
+					},
+					{
+						"branch": 1,
+						"desc": "+6% Cura e +4% Mana máxima por nível.",
+						"max_rank": 5,
+						"name": "Seiva Pura",
+						"tier": 1
+					},
+					{
+						"branch": 1,
+						"desc": "Desbloqueia a skill ativa [Espinhos Vivos] + +5% Dano mágico por nível.",
+						"max_rank": 5,
+						"name": "Espinhos Vivos",
+						"skill": {
+							"cooldown": 9.0,
+							"description": "Explosão de espinhos da floresta ao redor que fere com magia e empurra inimigos para longe.",
+							"icon": "img/hab/espinhos_vivos.jpg",
+							"id": "espinhos_vivos",
+							"mana": 16,
+							"name": "Espinhos Vivos",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 1,
+						"desc": "+10% Cura e +6% poder de todas as skills por nível.",
+						"max_rank": 3,
+						"name": "Bênção da Floresta",
+						"tier": 3
+					},
+					{
+						"branch": 2,
+						"desc": "+3% Velocidade de ataque por nível.",
+						"max_rank": 5,
+						"name": "Passos Leves",
+						"tier": 1
+					},
+					{
+						"branch": 2,
+						"desc": "Desbloqueia a skill ativa [Rajada Tripla] + +4% Vida e +4% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Rajada Tripla",
+						"skill": {
+							"cooldown": 5.5,
+							"description": "Dispara 3 flechas mágicas ultrarrápidas em sequência no inimigo à frente (não gasta flechas).",
+							"icon": "img/hab/disparo_veloz.jpg",
+							"id": "disparo_veloz",
+							"mana": 14,
+							"name": "Rajada Tripla",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 2,
+						"desc": "+6% Vel. ataque e +6% Dano de arco por nível.",
+						"max_rank": 3,
+						"name": "Rajada Divina",
+						"tier": 3
+					}
+				]
+			},
+			"weapons": [
+				"Arco"
+			]
+		},
+		{
+			"color": "#ffe175",
+			"id": "guardia",
+			"image": "img/classe_guardia.jpg",
+			"label": "Guardiã",
+			"mentor": "Annah",
+			"name_f": "Guardiã",
+			"name_m": "Guardião",
+			"offhand": [
+				"Orbe"
+			],
+			"passive": "+15% dano mágico/cura e +20% mana máxima",
+			"role": "Magia solar ofensiva, escudo e suporte (MEN / VIT)",
+			"second_classes": [
+				{
+					"color": "#fff08a",
+					"id": "paladina_solar",
+					"image": "img/segunda_paladina_solar.jpg",
+					"name_f": "Paladina Solar",
+					"name_m": "Paladino Solar",
+					"passive": "+22% curas/escudos, +18% vida máxima e +15% defesa",
+					"role": "Luz sagrada, escudos impenetráveis e suporte",
+					"skills": [
+						{
+							"cooldown": 14.0,
+							"description": "[2ª Classe] Escudo solar massivo para você e todo o grupo.",
+							"icon": "img/hab/manto_alvorecer.jpg",
+							"id": "manto_alvorecer",
+							"mana": 28,
+							"name": "Manto do Alvorecer",
+							"supreme": false
+						},
+						{
+							"cooldown": 8.5,
+							"description": "[2ª Classe] Pilar solar massivo que fere inimigos e cura você.",
+							"icon": "img/hab/martelo_aurora.jpg",
+							"id": "martelo_aurora",
+							"mana": 26,
+							"name": "Martelo da Aurora",
+							"supreme": false
+						}
+					]
+				},
+				{
+					"color": "#c77dff",
+					"id": "sacerdotisa_eclipse",
+					"image": "img/segunda_sacerdotisa_eclipse.jpg",
+					"name_f": "Sacerdotisa do Eclipse",
+					"name_m": "Sacerdote do Eclipse",
+					"passive": "+24% dano mágico, +8% crítico e +15% mana máxima",
+					"role": "Magia sombria-arcana de altíssimo dano em área",
+					"skills": [
+						{
+							"cooldown": 5.0,
+							"description": "[2ª Classe] 4 rajadas arcanas sombrias de alto dano mágico.",
+							"icon": "img/hab/lanca_eclipse.jpg",
+							"id": "lanca_eclipse",
+							"mana": 22,
+							"name": "Lança do Eclipse",
+							"supreme": false
+						},
+						{
+							"cooldown": 14.0,
+							"description": "[2ª Classe] Invoca 4 meteoros arcanos devastadores na área.",
+							"icon": "img/hab/colapso_estelar.jpg",
+							"id": "colapso_estelar",
+							"mana": 36,
+							"name": "Colapso Estelar",
+							"supreme": false
+						}
+					]
+				}
+			],
+			"skills": [
+				{
+					"cooldown": 3.0,
+					"description": "Dispara uma lança de luz concentrada que atravessa os inimigos em linha com alto dano mágico.",
+					"icon": "img/hab/lanca_solar.jpg",
+					"id": "lanca_solar",
+					"mana": 9,
+					"name": "Lança Solar",
+					"supreme": false
+				},
+				{
+					"cooldown": 5.5,
+					"description": "Invoca um pilar de luz do céu causando alto dano mágico em área e curando parte da sua vida.",
+					"icon": "img/hab/julgamento_luz.jpg",
+					"id": "julgamento_luz",
+					"mana": 16,
+					"name": "Julgamento de Luz",
+					"supreme": false
+				},
+				{
+					"cooldown": 8.0,
+					"description": "Explosão de luz mágica em volta que causa alto dano mágico e empurra os inimigos.",
+					"icon": "img/hab/clarao.jpg",
+					"id": "clarao",
+					"mana": 16,
+					"name": "Clarão",
+					"supreme": false
+				},
+				{
+					"cooldown": 12.0,
+					"description": "Um escudo de luz no aliado mais ferido por perto (ou em você) que absorve dano por 8 segundos.",
+					"icon": "img/hab/elo_protetor.jpg",
+					"id": "elo_protetor",
+					"mana": 18,
+					"name": "Elo Protetor",
+					"supreme": false
+				},
+				{
+					"cooldown": 10.0,
+					"description": "Cura na hora você e todos do grupo por perto.",
+					"icon": "img/hab/abraco_restaurador.jpg",
+					"id": "abraco_restaurador",
+					"mana": 25,
+					"name": "Abraço Restaurador",
+					"supreme": false
+				},
+				{
+					"cooldown": 30.0,
+					"description": "Você e o grupo por perto recebem 20% menos dano por 15 segundos.",
+					"icon": "img/hab/corrente_de_coragem.jpg",
+					"id": "corrente_de_coragem",
+					"mana": 30,
+					"name": "Corrente de Coragem",
+					"supreme": false
+				}
+			],
+			"stat_guide": "Priorize Mente (dano mágico do cajado, mana máxima e força das curas/escudos) e Vitalidade para ficar viva protegendo o grupo.",
+			"tree": {
+				"branches": [
+					"Fúria Solar",
+					"Égide de Luz",
+					"Graça Celestial"
+				],
+				"nodes": [
+					{
+						"branch": 0,
+						"desc": "+5% Dano mágico por nível.",
+						"max_rank": 5,
+						"name": "Chama Solar",
+						"tier": 1
+					},
+					{
+						"branch": 0,
+						"desc": "+6% poder das skills mágicas por nível.",
+						"max_rank": 5,
+						"name": "Luz Abrasadora",
+						"tier": 2
+					},
+					{
+						"branch": 0,
+						"desc": "Desbloqueia a Suprema [Juízo Celestial] + +8% Dano mágico e +4% Crítico por nível.",
+						"max_rank": 3,
+						"name": "Juízo Celestial",
+						"skill": {
+							"cooldown": 15.0,
+							"description": "Suprema: invoca 3 pilares solares do céu em grande área causando dano mágico devastador e curando você e aliados dentro da luz.",
+							"icon": "img/hab/juizo_celestial.jpg",
+							"id": "juizo_celestial",
+							"mana": 30,
+							"name": "Juízo Celestial",
+							"supreme": true
+						},
+						"tier": 3
+					},
+					{
+						"branch": 1,
+						"desc": "+4% Vida máxima e +4% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Fé Inabalável",
+						"tier": 1
+					},
+					{
+						"branch": 1,
+						"desc": "Desbloqueia a skill ativa [Santuário de Luz] + +6% força de escudos e curas por nível.",
+						"max_rank": 5,
+						"name": "Santuário de Luz",
+						"skill": {
+							"cooldown": 12.0,
+							"description": "Consagra o chão por 4 segundos: fere inimigos com luz sagrada e cura você e aliados dentro da área a cada pulso.",
+							"icon": "img/hab/santuario_luz.jpg",
+							"id": "santuario_luz",
+							"mana": 22,
+							"name": "Santuário de Luz",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 1,
+						"desc": "+8% Vida máxima, +6% Defesa e +8% Curas/Escudos por nível.",
+						"max_rank": 3,
+						"name": "Baluarte da Aurora",
+						"tier": 3
+					},
+					{
+						"branch": 2,
+						"desc": "+6% Mana máxima por nível.",
+						"max_rank": 5,
+						"name": "Fonte de Mana",
+						"tier": 1
+					},
+					{
+						"branch": 2,
+						"desc": "Desbloqueia a skill ativa [Orbe Purificador] + +3% Vel. ataque e +4% Dano mágico por nível.",
+						"max_rank": 5,
+						"name": "Orbe Purificador",
+						"skill": {
+							"cooldown": 4.5,
+							"description": "Dispara 3 esferas solares em rajada contra o inimigo à frente com alto dano mágico.",
+							"icon": "img/hab/orbe_purificador.jpg",
+							"id": "orbe_purificador",
+							"mana": 13,
+							"name": "Orbe Purificador",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 2,
+						"desc": "+8% poder das skills e +8% Mana máxima por nível.",
+						"max_rank": 3,
+						"name": "Despertar do Serafim",
+						"tier": 3
+					}
+				]
+			},
+			"weapons": [
+				"Cajado"
+			]
+		},
+		{
+			"color": "#a66bff",
+			"id": "trapaceiro",
+			"image": "img/classe_trapaceiro.jpg",
+			"label": "Trapaceiro",
+			"mentor": "Laith",
+			"name_f": "Trapaceira",
+			"name_m": "Trapaceiro",
+			"offhand": [
+				"Adaga secundária"
+			],
+			"passive": "+6% crítico, 2% a 8% desconto nas lojas (ouro/cristal, evolui na Árvore) e 15% no refino",
+			"role": "Crítico rápido e economia (DES / FOR)",
+			"second_classes": [
+				{
+					"color": "#72c8ff",
+					"id": "duelista_fantasma",
+					"image": "img/segunda_duelista_fantasma.jpg",
+					"name_f": "Duelista Fantasma",
+					"name_m": "Duelista Fantasma",
+					"passive": "+15% vel. de ataque, +10% vel. movimento e +10% dano",
+					"role": "Mobilidade sobrenatural e rajadas ultrarrápidas",
+					"skills": [
+						{
+							"cooldown": 6.5,
+							"description": "[2ª Classe] Surge atrás do alvo com golpe letal de 280% de dano.",
+							"icon": "img/hab/corte_fantasma.jpg",
+							"id": "corte_fantasma",
+							"mana": 20,
+							"name": "Corte Fantasma",
+							"supreme": false
+						},
+						{
+							"cooldown": 9.0,
+							"description": "[2ª Classe] 7 golpes instantâneos em alta velocidade.",
+							"icon": "img/hab/miragem_cortante.jpg",
+							"id": "miragem_cortante",
+							"mana": 26,
+							"name": "Miragem Cortante",
+							"supreme": false
+						}
+					]
+				},
+				{
+					"color": "#ff4d6d",
+					"id": "assassino_carmesim",
+					"image": "img/segunda_assassino_carmesim.jpg",
+					"name_f": "Assassina Carmesim",
+					"name_m": "Assassino Carmesim",
+					"passive": "+14% crítico e +18% dano físico",
+					"role": "Execução crítica e venenos letais",
+					"skills": [
+						{
+							"cooldown": 6.5,
+							"description": "[2ª Classe] Golpe profundo que causa veneno pesado contínuo por 5s.",
+							"icon": "img/hab/lamina_envenenada.jpg",
+							"id": "lamina_envenenada",
+							"mana": 22,
+							"name": "Lâmina Envenenada",
+							"supreme": false
+						},
+						{
+							"cooldown": 13.0,
+							"description": "[2ª Classe] Execução sombria em 360° com +45% de crítico garantido.",
+							"icon": "img/hab/tempestade_rubra.jpg",
+							"id": "tempestade_rubra",
+							"mana": 32,
+							"name": "Tempestade Rubra",
+							"supreme": false
+						}
+					]
+				}
+			],
+			"skills": [
+				{
+					"cooldown": 9.0,
+					"description": "Calcula o ponto certo: o seu próximo golpe (em até 6 segundos) é crítico com certeza.",
+					"icon": "img/hab/golpe_calculado.jpg",
+					"id": "golpe_calculado",
+					"mana": 12,
+					"name": "Golpe Calculado",
+					"supreme": false
+				},
+				{
+					"cooldown": 8.0,
+					"description": "Some numa nuvem violeta e reaparece atrás do inimigo mais próximo, golpeando pelas costas.",
+					"icon": "img/hab/passo_sombrio.jpg",
+					"id": "passo_sombrio",
+					"mana": 16,
+					"name": "Passo Sombrio",
+					"supreme": false
+				},
+				{
+					"cooldown": 5.0,
+					"description": "Uma sequência ultrarrápida de 4 golpes no alvo à frente.",
+					"icon": "img/hab/laminas_duplas.jpg",
+					"id": "laminas_duplas",
+					"mana": 14,
+					"name": "Lâminas Duplas",
+					"supreme": false
+				},
+				{
+					"cooldown": 12.0,
+					"description": "Marca o inimigo mais próximo: ele recebe 20% a mais de dano de todos por 8 segundos.",
+					"icon": "img/hab/ponto_fraco.jpg",
+					"id": "ponto_fraco",
+					"mana": 15,
+					"name": "Ponto Fraco",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Buff único: aumenta sua chance de crítico em +15% e velocidade de ataque em +20% por 25 segundos.",
+					"icon": "img/hab/instinto_letal.jpg",
+					"id": "instinto_letal",
+					"mana": 15,
+					"name": "Instinto Letal",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Buff em área: aumenta em +15% a velocidade de ataque sua e dos aliados próximos por 25 segundos.",
+					"icon": "img/hab/nevoa_agil.jpg",
+					"id": "nevoa_agil",
+					"mana": 16,
+					"name": "Névoa Ágil",
+					"supreme": false
+				}
+			],
+			"stat_guide": "Priorize Destreza (dano das adagas, crítico e velocidade de ataque) junto com Vitalidade ou Força para explodir alvos marcados com Ponto Fraco sem cair fácil.",
+			"tree": {
+				"branches": [
+					"Lâminas Furtivas",
+					"Golpe Fatal",
+					"Sombras Ágeis"
+				],
+				"nodes": [
+					{
+						"branch": 0,
+						"desc": "+4% Dano com adagas por nível.",
+						"max_rank": 5,
+						"name": "Gume Oculto",
+						"tier": 1
+					},
+					{
+						"branch": 0,
+						"desc": "+5% poder das skills de Trapaceiro por nível.",
+						"max_rank": 5,
+						"name": "Dança das Adagas",
+						"tier": 2
+					},
+					{
+						"branch": 0,
+						"desc": "Desbloqueia a Suprema [Execução Sombria] + +7% Dano e +6% poder das skills por nível.",
+						"max_rank": 3,
+						"name": "Execução Sombria",
+						"skill": {
+							"cooldown": 13.0,
+							"description": "Suprema: tempestade de cortes sombrios em 360° com +35% de chance de crítico extra contra todos os inimigos ao redor.",
+							"icon": "img/hab/execucao_sombria.jpg",
+							"id": "execucao_sombria",
+							"mana": 26,
+							"name": "Execução Sombria",
+							"supreme": true
+						},
+						"tier": 3
+					},
+					{
+						"branch": 1,
+						"desc": "+2.5% Chance de Crítico por nível.",
+						"max_rank": 5,
+						"name": "Ponto Vital",
+						"tier": 1
+					},
+					{
+						"branch": 1,
+						"desc": "Desbloqueia a skill ativa [Leque de Adagas] + +3% Crítico e +3% Dano por nível.",
+						"max_rank": 5,
+						"name": "Leque de Adagas",
+						"skill": {
+							"cooldown": 6.0,
+							"description": "Arremessa 5 adagas sombrias em leque à frente, perfurando inimigos a média distância.",
+							"icon": "img/hab/leque_adagas.jpg",
+							"id": "leque_adagas",
+							"mana": 14,
+							"name": "Leque de Adagas",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 1,
+						"desc": "+5% Crítico e +5% Vel. ataque por nível.",
+						"max_rank": 3,
+						"name": "Sombra Letal",
+						"tier": 3
+					},
+					{
+						"branch": 2,
+						"desc": "+3% Velocidade de ataque e +1% Desconto em lojas (ouro e cristal) por nível (2%→8%).",
+						"max_rank": 6,
+						"name": "Reflexos Rápidos",
+						"tier": 1
+					},
+					{
+						"branch": 2,
+						"desc": "Desbloqueia a skill ativa [Corte Venenoso] + +4% Vida e +4% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Corte Venenoso",
+						"skill": {
+							"cooldown": 7.0,
+							"description": "Golpeia com lâminas envenenadas, causando dano imediato e veneno contínuo por 4 segundos.",
+							"icon": "img/hab/corte_venenoso.jpg",
+							"id": "corte_venenoso",
+							"mana": 14,
+							"name": "Corte Venenoso",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 2,
+						"desc": "+6% Vel. ataque e +6% Vida máxima por nível.",
+						"max_rank": 3,
+						"name": "Fantasma Vivo",
+						"tier": 3
+					}
+				]
+			},
+			"weapons": [
+				"Adagas"
+			]
+		},
+		{
+			"color": "#e0623c",
+			"id": "colosso",
+			"image": "img/classe_colosso.jpg",
+			"label": "Colosso",
+			"mentor": "Monthre",
+			"name_f": "Colosso",
+			"name_m": "Colosso",
+			"offhand": [
+				"Escudo"
+			],
+			"passive": "+20% vida máxima e +20% defesa",
+			"role": "Tanque e impacto em área (VIT / FOR)",
+			"second_classes": [
+				{
+					"color": "#70b8ff",
+					"id": "bastiao_imortal",
+					"image": "img/segunda_bastiao_imortal.jpg",
+					"name_f": "Bastião Imortal",
+					"name_m": "Bastião Imortal",
+					"passive": "+28% vida máxima, +25% defesa e +8% reflexo",
+					"role": "Muralha indestrutível com escudo e reflexo",
+					"skills": [
+						{
+							"cooldown": 18.0,
+							"description": "[2ª Classe] Ergue escudo colossal equivalente a 45% da Vida Máxima.",
+							"icon": "img/hab/muralha_inabalavel.jpg",
+							"id": "muralha_inabalavel",
+							"mana": 26,
+							"name": "Muralha Inabalável",
+							"supreme": false
+						},
+						{
+							"cooldown": 22.0,
+							"description": "[2ª Classe] Concede +35% resistência para você e aliados por 20s.",
+							"icon": "img/hab/grito_guardiao.jpg",
+							"id": "grito_guardiao",
+							"mana": 24,
+							"name": "Grito do Guardião",
+							"supreme": false
+						}
+					]
+				},
+				{
+					"color": "#ff5e2b",
+					"id": "tita_ruina",
+					"image": "img/segunda_tita_ruina.jpg",
+					"name_f": "Titã da Ruína",
+					"name_m": "Titã da Ruína",
+					"passive": "+24% dano físico, +10% crítico e +12% vida máxima",
+					"role": "Destruição brutal de 2 mãos em área",
+					"skills": [
+						{
+							"cooldown": 7.5,
+							"description": "[2ª Classe] Impacto colossal de 260% de dano que reduz velocidade dos inimigos.",
+							"icon": "img/hab/esmagamento_abissal.jpg",
+							"id": "esmagamento_abissal",
+							"mana": 24,
+							"name": "Esmagamento Abissal",
+							"supreme": false
+						},
+						{
+							"cooldown": 14.0,
+							"description": "[2ª Classe] Erupção titânica de 320% de dano em área com atordoamento de 2s.",
+							"icon": "img/hab/furia_vulcao.jpg",
+							"id": "furia_vulcao",
+							"mana": 34,
+							"name": "Fúria do Vulcão",
+							"supreme": false
+						}
+					]
+				}
+			],
+			"skills": [
+				{
+					"cooldown": 8.0,
+					"description": "Obriga todos os monstros por perto a atacar você (protege o grupo).",
+					"icon": "img/hab/provocar.jpg",
+					"id": "provocar",
+					"mana": 10,
+					"name": "Provocar",
+					"supreme": false
+				},
+				{
+					"cooldown": 7.0,
+					"description": "Bate o pé no chão: fere quem estiver em volta e deixa os inimigos lentos por 4 segundos.",
+					"icon": "img/hab/pisao.jpg",
+					"id": "pisao",
+					"mana": 16,
+					"name": "Pisão",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Você segura a pancada pelo grupo: todos por perto recebem 35% menos dano por 6 segundos.",
+					"icon": "img/hab/abraco_de_urso.jpg",
+					"id": "abraco_de_urso",
+					"mana": 24,
+					"name": "Abraço de Urso",
+					"supreme": false
+				},
+				{
+					"cooldown": 18.0,
+					"description": "Cria em você um escudo igual a 20% da sua vida máxima por 10 segundos.",
+					"icon": "img/hab/pele_de_pedra.jpg",
+					"id": "pele_de_pedra",
+					"mana": 18,
+					"name": "Pele de Pedra",
+					"supreme": false
+				},
+				{
+					"cooldown": 25.0,
+					"description": "Buff em área: aumenta em +30% a resistência sua e dos aliados próximos por 25 segundos.",
+					"icon": "img/hab/muralha_viva.jpg",
+					"id": "muralha_viva",
+					"mana": 16,
+					"name": "Muralha Viva",
+					"supreme": false
+				},
+				{
+					"cooldown": 24.0,
+					"description": "Buff único: aumenta seu dano em +20% e regenera vida continuamente em combate por 20 segundos.",
+					"icon": "img/hab/sangue_titan.jpg",
+					"id": "sangue_titan",
+					"mana": 16,
+					"name": "Sangue de Titã",
+					"supreme": false
+				}
+			],
+			"stat_guide": "Invista forte em Vitalidade (muralha de vida e defesa com Pele de Pedra) e Força (dano da clava, Pisão e Abraço de Urso).",
+			"tree": {
+				"branches": [
+					"Bastião de Pedra",
+					"Impacto Sísmico",
+					"Sangue de Gigante"
+				],
+				"nodes": [
+					{
+						"branch": 0,
+						"desc": "+5% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Pele de Granito",
+						"tier": 1
+					},
+					{
+						"branch": 0,
+						"desc": "Desbloqueia a skill ativa [Onda Sísmica] + +5% Vida e +4% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Onda Sísmica",
+						"skill": {
+							"cooldown": 6.5,
+							"description": "Bate o malho no chão abrindo uma fissura de pedras em linha reta até 9,5 metros.",
+							"icon": "img/hab/onda_sismica.jpg",
+							"id": "onda_sismica",
+							"mana": 15,
+							"name": "Onda Sísmica",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 0,
+						"desc": "+10% Defesa e +8% Vida máxima por nível.",
+						"max_rank": 3,
+						"name": "Fortaleza Viva",
+						"tier": 3
+					},
+					{
+						"branch": 1,
+						"desc": "+4% Dano físico por nível.",
+						"max_rank": 5,
+						"name": "Peso do Malho",
+						"tier": 1
+					},
+					{
+						"branch": 1,
+						"desc": "+6% poder das skills de Colosso por nível.",
+						"max_rank": 5,
+						"name": "Fúria Sísmica",
+						"tier": 2
+					},
+					{
+						"branch": 1,
+						"desc": "Desbloqueia a Suprema [Cataclismo Titânico] + +7% Dano físico e +7% poder das skills por nível.",
+						"max_rank": 3,
+						"name": "Cataclismo Titânico",
+						"skill": {
+							"cooldown": 15.0,
+							"description": "Suprema: esmaga a terra erguendo estacas vulcânicas em grande área, causando dano massivo, atordoamento (2 s) e lentidão.",
+							"icon": "img/hab/cataclismo_titan.jpg",
+							"id": "cataclismo_titan",
+							"mana": 28,
+							"name": "Cataclismo Titânico",
+							"supreme": true
+						},
+						"tier": 3
+					},
+					{
+						"branch": 2,
+						"desc": "+5% Vida máxima por nível.",
+						"max_rank": 5,
+						"name": "Coração da Montanha",
+						"tier": 1
+					},
+					{
+						"branch": 2,
+						"desc": "Desbloqueia a skill ativa [Impacto Esmagador] + +6% Cura e +5% Mana por nível.",
+						"max_rank": 5,
+						"name": "Impacto Esmagador",
+						"skill": {
+							"cooldown": 8.0,
+							"description": "Avança imparável contra o inimigo à frente, causando dano pesado e atordoando por 1,5 segundo.",
+							"icon": "img/hab/furia_colossal.jpg",
+							"id": "furia_colossal",
+							"mana": 14,
+							"name": "Impacto Esmagador",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 2,
+						"desc": "+9% Vida máxima e +8% Cura/Regen por nível.",
+						"max_rank": 3,
+						"name": "Espírito Imortal",
+						"tier": 3
+					}
+				]
+			},
+			"weapons": [
+				"Clava / Malho"
+			]
+		}
+	],
+	"rebirth": {
+		"class_change_rebirths": 4,
+		"costs": [
+			{
+				"crystals": 5,
+				"gold": 50000,
+				"rebirth": 1,
+				"rift_tier": 0,
+				"seals": 1
+			},
+			{
+				"crystals": 12,
+				"gold": 120000,
+				"rebirth": 2,
+				"rift_tier": 0,
+				"seals": 1
+			},
+			{
+				"crystals": 22,
+				"gold": 250000,
+				"rebirth": 3,
+				"rift_tier": 0,
+				"seals": 2
+			},
+			{
+				"crystals": 35,
+				"gold": 450000,
+				"rebirth": 4,
+				"rift_tier": 3,
+				"seals": 2
+			},
+			{
+				"crystals": 50,
+				"gold": 750000,
+				"rebirth": 5,
+				"rift_tier": 5,
+				"seals": 3
+			},
+			{
+				"crystals": 70,
+				"gold": 1200000,
+				"rebirth": 6,
+				"rift_tier": 7,
+				"seals": 4
+			}
+		],
+		"max_rebirths": 6,
+		"min_level": 100,
+		"stat_points": 40
+	},
+	"second_class": {
+		"min_level": 80,
+		"min_rebirths": 2
+	}
+}

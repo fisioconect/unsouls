@@ -20,8 +20,8 @@
   <a href="#inicio" class="topo-marca"><img src="img/icone.png" alt="" width="32" height="32"> Un-Souls</a>
   <nav>
     <a href="#mundo">O mundo</a>
-    <a href="#classes">Classes</a>
-    <a href="#regioes">Regiões</a>
+    <a href="classes.html">Classes</a>
+    <a href="#galeria">Imagens</a>
     <a href="#novidades">Novidades</a>
     <a href="#baixar" class="topo-botao">Baixar</a>
   </nav>
@@ -93,10 +93,32 @@
         <div class="classe-info"><h3>Colosso</h3><p class="classe-mentor">com Monthre</p><p>Provoca os monstros, aguenta o dano pelos amigos e esmaga em área.</p></div>
       </article>
     </div>
+    <a class="botao botao-runa botao-guia" href="classes.html"><span class="botao-titulo">Guia completo das classes</span><span class="botao-detalhe">habilidades, talentos e 2ª Classe</span></a>
   </div>
 </section>
 
-<section id="regioes" class="secao">
+<section id="galeria" class="secao">
+  <div class="largura">
+    <h2 class="titulo"><span>Imagens do jogo</span></h2>
+    <p class="secao-intro">Gravado no próprio jogo, num servidor de teste com dez personagens.</p>
+    <div class="video-jogo">
+      <video src="video/vitrine.mp4" poster="img/jogo/cidade_fonte.jpg" controls muted loop playsinline preload="none"></video>
+    </div>
+    <div class="prints">
+      <figure><img src="img/jogo/cidade_fonte.jpg" alt="" loading="lazy"><figcaption><b>Velmora</b>A praça da fonte cheia, com equipamento +15 e asas.</figcaption></figure>
+      <figure><img src="img/jogo/dunas_cacada.jpg" alt="" loading="lazy"><figcaption><b>Dunas de Kael</b>Caçada em grupo no deserto.</figcaption></figure>
+      <figure><img src="img/jogo/fenda_khamsin.jpg" alt="" loading="lazy"><figcaption><b>Fenda do Eco</b>Khamsin, o Sopro das Dunas, na onda final.</figcaption></figure>
+      <figure><img src="img/jogo/mare_combate.jpg" alt="" loading="lazy"><figcaption><b>Arena da Maré</b>Ondas sem fim por 8 minutos.</figcaption></figure>
+      <figure><img src="img/jogo/dunas_grupo.jpg" alt="" loading="lazy"><figcaption><b>Dunas de Kael</b>Habilidades de várias classes ao mesmo tempo.</figcaption></figure>
+      <figure><img src="img/jogo/fenda_chefe.jpg" alt="" loading="lazy"><figcaption><b>Fenda do Eco</b>As zonas roxas avisam onde o chefe vai bater.</figcaption></figure>
+      <figure><img src="img/jogo/cidade_praca.jpg" alt="" loading="lazy"><figcaption><b>Velmora</b>Ponto de encontro antes da caçada.</figcaption></figure>
+      <figure><img src="img/jogo/mare_onda.jpg" alt="" loading="lazy"><figcaption><b>Arena da Maré</b>Grupo de cinco segurando a onda.</figcaption></figure>
+      <figure><img src="img/jogo/fenda_selo.jpg" alt="" loading="lazy"><figcaption><b>Fenda do Eco</b>Grupo de cinco contra o chefe.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="regioes" class="secao secao-escura">
   <div class="largura">
     <h2 class="titulo"><span>Regiões</span></h2>
     <p class="secao-intro">Da Clareira onde todos chegam até santuários que só os Renascidos alcançam.</p>
@@ -121,7 +143,7 @@
   </div>
 </section>
 
-<section id="baixar" class="secao secao-escura">
+<section id="baixar" class="secao">
   <div class="largura">
     <h2 class="titulo"><span>Baixar</span></h2>
     <p class="secao-intro" id="baixar-versao">Sempre a versão mais nova. Depois de instalado, o jogo se atualiza sozinho.</p>
@@ -151,10 +173,16 @@
   </div>
 </section>
 
-<section id="novidades" class="secao">
+<section id="novidades" class="secao secao-escura">
   <div class="largura largura-texto">
     <h2 class="titulo"><span>Novidades</span></h2>
-    <div id="novidades-lista" class="novidades"><p class="carregando">Carregando as últimas versões...</p></div>
+    <p class="secao-intro">Acompanhe as notas de cada versão e os ajustes de equilíbrio do servidor.</p>
+    <div class="novidades-abas" role="tablist" aria-label="Tipo de notas">
+      <button type="button" class="aba ativa" role="tab" aria-selected="true" data-aba="atualizacoes">Notas de Atualização</button>
+      <button type="button" class="aba" role="tab" aria-selected="false" data-aba="balance">Balance Patch</button>
+    </div>
+    <div id="novidades-lista" class="novidades" role="tabpanel"><p class="carregando">Carregando as últimas versões...</p></div>
+    <div id="balance-lista" class="novidades oculto" role="tabpanel"><p class="carregando">Carregando notas de balanceamento...</p></div>
   </div>
 </section>
 
