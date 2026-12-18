@@ -101,21 +101,43 @@
     document.getElementById("baixar-versao").textContent =
       "Versão atual: " + versionText + ". Depois de instalado, o jogo se atualiza sozinho.";
 
-    box.innerHTML = "";
-    releases.forEach(function (r, i) {
+    function buildReleaseCard(r, isCurrent) {
       var body = r.body || "Sem notas.";
       var hasBalance = /balance\s*patch|\[BUFF\]|\[NERF\]|\[AJUSTE\]/i.test(body);
       var art = document.createElement("article");
       art.className = "versao";
       art.innerHTML =
         '<div class="versao-cabeca"><h3>' + escapeHtml(r.name || r.tag_name) +
-        (i === 0 ? '<span class="versao-selo">ATUAL</span>' : "") +
+        (isCurrent ? '<span class="versao-selo">ATUAL</span>' : "") +
         (hasBalance ? '<span class="versao-selo versao-selo-balance">BALANCE</span>' : "") +
         '</h3><span class="versao-data">' + dataBR(r.published_at) + "</span></div>" +
         '<div class="versao-notas">' + renderNotes(body) + "</div>";
+      return art;
+    }
+
+    // Aba principal: limita às 2 últimas atualizações para manter a página enxuta.
+    box.innerHTML = "";
+    releases.slice(0, 2).forEach(function (r, i) {
+      var art = buildReleaseCard(r, i === 0);
       box.appendChild(art);
       addCollapseIfTall(art);
     });
+
+    // Aba Histórico: lista todas as atualizações passadas (a partir da 3ª ou todas se <= 2).
+    var histBox = document.getElementById("historico-lista");
+    if (histBox) {
+      var past = releases.slice(2);
+      if (!past.length) {
+        histBox.innerHTML = '<p class="carregando">Todas as versões publicadas já estão visíveis em Notas de Atualização.</p>';
+      } else {
+        histBox.innerHTML = "";
+        past.forEach(function (r) {
+          var art = buildReleaseCard(r, false);
+          histBox.appendChild(art);
+          addCollapseIfTall(art);
+        });
+      }
+    }
   }
 
   function showBalance(md) {
@@ -164,8 +186,10 @@
       });
       var up = document.getElementById("novidades-lista");
       var bal = document.getElementById("balance-lista");
+      var hist = document.getElementById("historico-lista");
       if (up) up.classList.toggle("oculto", target !== "atualizacoes");
       if (bal) bal.classList.toggle("oculto", target !== "balance");
+      if (hist) hist.classList.toggle("oculto", target !== "historico");
     });
   });
 
@@ -188,7 +212,7 @@
     setLink(kind, "https://github.com/" + repo + "/releases/latest/download/" + FILES[kind]);
   });
 
-  fetch("https://api.github.com/repos/" + repo + "/releases?per_page=8", { headers: { Accept: "application/vnd.github+json" } })
+  fetch("https://api.github.com/repos/" + repo + "/releases?per_page=30", { headers: { Accept: "application/vnd.github+json" } })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(showReleases)
     .catch(function () {

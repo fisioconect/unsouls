@@ -1,5 +1,30 @@
 # Balance Patches — Un-Souls
 
+## Balance Patch · v1.9.0-beta
+_17 de dezembro de 2026_
+
+### Arena da Maré (Fim de Jogo)
+- [AJUSTE] **Escalonamento de Dano na Arena da Maré:** corrigido o bug de dupla multiplicação de dano por Renascimento (`_spawn_horde_wave` aplicava `1 + R×20%` em cima do escalonamento que `MonsterAI` já fazia por ciclo), que causava hit-kill em personagens R4/R5 mesmo com 16k+ de Vida e 1.500+ de Defesa. Agora o multiplicador de dano da Maré escala suavemente por minuto (`0.62×` no minuto 1 até `1.18×` no minuto 8; elites `×1.08`).
+
+### Classe Druida & 2ª Classe (Druida Primevo)
+- [BUFF] **Druida Primevo (2ª Classe):** libera até **3 feras ativas simultâneas** (`+1` limite), `+25%` vida e `+15%` dano para invocações, **Chamado do Alfa** (Quimera elite em miniatura com golpe em área de 3 m) e **Rugido da Fenda** (empurrão + atordoamento de 3,0 s a 4,5 s em PvE; máx. 1,2 s no PvP).
+- [BUFF] **Asas & Set Vínculo da Fenda (Druida):** novos bônus de equipamento (`Vida das Feras` e `Dano das Feras`) nas Asas de Raiz Viva / Copa Primeva e no Conjunto Vínculo da Fenda (Dorian, R3+).
+
+---
+
+## Balance Patch · v1.6.0-beta
+_17 de dezembro de 2026_
+
+### Classe Druida & Invocações
+- [BUFF] **Crítico das Feras Aliadas:** invocações deixam de ter crítico fixo de 5% e passam a herdar **50% da chance de crítico do Druida** (teto de 45%).
+- [BUFF] **Vínculo Feroz (correção):** o bônus de `+20% velocidade` agora acelera também a cadência de ataque das feras (antes acelerava apenas a movimentação).
+
+### Drops & Progressão Inicial
+- [NERF] **Mapas Iniciais (Clareira, Bosque e Ruínas):** chance de drop de **Pedra de Afinação** e **Tomo de Maestria** em monstros comuns reduzida para evitar excesso de recursos no início da jornada (elites, chefes e mapas avançados mantidos).
+- [AJUSTE] **Arsenal Troféu (R5):** 5 armas R5 (~12% acima do Craft R3 base) e 2 conjuntos R5 sem classe (`Brasa Primordial` e `Eco Selvagem`) introduzidos mantendo peças R3 **★ Ancestrais** competitivas.
+
+---
+
 ## Balance Patch · v1.4.0-beta
 _17 de dezembro de 2026_
 

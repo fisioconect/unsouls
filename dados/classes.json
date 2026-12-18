@@ -933,6 +933,210 @@
 			]
 		},
 		{
+			"color": "#7fd36a",
+			"id": "druida",
+			"image": "img/classe_druida.jpg",
+			"label": "Druida",
+			"mentor": "Marvin",
+			"name_f": "Druida",
+			"name_m": "Druida",
+			"offhand": [
+				"Orbe"
+			],
+			"passive": "Dois Companheiros: usa 2 pets (o 2º dá metade dos bônus) e as feras têm +10% de vida",
+			"role": "Feras aliadas, magia da natureza e controle (MEN / VIT)",
+			"second_classes": [
+				{
+					"color": "#44e882",
+					"id": "druida_primevo",
+					"image": "img/segunda_druida_primevo.jpg",
+					"name_f": "Druida Primeva",
+					"name_m": "Druida Primevo",
+					"passive": "+1 invocação ativa (até 3), feras +25% vida e +15% dano",
+					"role": "Alfa da matilha: 3 feras simultâneas, fera elite e rugido atordoante",
+					"skills": [
+						{
+							"cooldown": 22.0,
+							"description": "Invoca uma fera ELITE em miniatura (Quimera do Selo) por 18 s: +55% vida, +35% dano e golpe em área! Conta no limite de 3 feras.",
+							"icon": "img/hab/chamado_alfa.jpg",
+							"id": "chamado_alfa",
+							"mana": 22,
+							"name": "Chamado do Alfa",
+							"supreme": false
+						},
+						{
+							"cooldown": 18.0,
+							"description": "Rugido primordial que empurra e ATORDOA todos os inimigos ao redor (3,0 s a 4,5 s em PvE; máx. 1,2 s no PvP).",
+							"icon": "img/hab/rugido_fenda.jpg",
+							"id": "rugido_fenda",
+							"mana": 20,
+							"name": "Rugido da Fenda",
+							"supreme": false
+						}
+					]
+				}
+			],
+			"skills": [
+				{
+					"cooldown": 12.0,
+					"description": "Chama uma fera que luta corpo a corpo ao seu lado por 25 s (Lobo da Fenda; troque a fera com o Marvin). Até 2 feras ao mesmo tempo.",
+					"icon": "img/hab/chamado_matilha.jpg",
+					"id": "chamado_matilha",
+					"mana": 12,
+					"name": "Chamado da Matilha",
+					"supreme": false
+				},
+				{
+					"cooldown": 12.0,
+					"description": "Chama uma fera que ataca de longe por 25 s (Diabrete de Brasa; troque a fera com o Marvin). Conta no limite de 2 feras.",
+					"icon": "img/hab/chamado_ninho.jpg",
+					"id": "chamado_ninho",
+					"mana": 12,
+					"name": "Chamado do Ninho",
+					"supreme": false
+				},
+				{
+					"cooldown": 20.0,
+					"description": "Suas feras ganham +30% de dano e +20% de velocidade por 10 s e recuperam 20% da vida.",
+					"icon": "img/hab/vinculo_feroz.jpg",
+					"id": "vinculo_feroz",
+					"mana": 10,
+					"name": "Vínculo Feroz",
+					"supreme": false
+				},
+				{
+					"cooldown": 18.0,
+					"description": "Quatro feras saltam da terra em volta do alvo, dão um golpe em área cada e somem.",
+					"icon": "img/hab/estouro_fenda.jpg",
+					"id": "estouro_fenda",
+					"mana": 16,
+					"name": "Estouro da Fenda",
+					"supreme": false
+				},
+				{
+					"cooldown": 22.0,
+					"description": "Uma casca de madeira viva te protege (escudo de 18% da vida por 8 s). Suas feras ganham metade do escudo.",
+					"icon": "img/hab/casca_ancestral.jpg",
+					"id": "casca_ancestral",
+					"mana": 10,
+					"name": "Casca Ancestral",
+					"supreme": false
+				},
+				{
+					"cooldown": 14.0,
+					"description": "Marca o inimigo mais perto por 8 s: ele recebe +25% de dano e suas feras atacam só ele.",
+					"icon": "img/hab/marca_presa.jpg",
+					"id": "marca_presa",
+					"mana": 6,
+					"name": "Marca da Presa",
+					"supreme": false
+				}
+			],
+			"stat_guide": "Priorize Mente (dano mágico do cajado e força das feras, que copiam o seu dano) e Vitalidade (as feras nascem com parte da sua vida).",
+			"tree": {
+				"branches": [
+					"Matilha",
+					"Raiz Antiga",
+					"Espírito da Fenda"
+				],
+				"nodes": [
+					{
+						"branch": 0,
+						"desc": "+6% dano das feras por nível.",
+						"max_rank": 5,
+						"name": "Presas Afiadas",
+						"tier": 1
+					},
+					{
+						"branch": 0,
+						"desc": "+8% vida das feras por nível.",
+						"max_rank": 5,
+						"name": "Couro Grosso",
+						"tier": 2
+					},
+					{
+						"branch": 0,
+						"desc": "Desbloqueia a Suprema [Fúria da Mãe-Fera] + +10% dano das feras e +2 s de vida delas por nível.",
+						"max_rank": 3,
+						"name": "Instinto de Alfa",
+						"skill": {
+							"cooldown": 30.0,
+							"description": "[Suprema] Invoca uma debandada espectral de 6 feras que devastam uma grande área ao redor do alvo.",
+							"icon": "",
+							"id": "furia_mae_fera",
+							"mana": 32,
+							"name": "Fúria da Mãe-Fera",
+							"supreme": true
+						},
+						"tier": 3
+					},
+					{
+						"branch": 1,
+						"desc": "+4% Vida máxima e +4% Defesa por nível.",
+						"max_rank": 5,
+						"name": "Raiz Profunda",
+						"tier": 1
+					},
+					{
+						"branch": 1,
+						"desc": "Desbloqueia a skill ativa [Brotar da Seiva] + +6% força de escudos e curas por nível.",
+						"max_rank": 5,
+						"name": "Seiva Protetora",
+						"skill": {
+							"cooldown": 16.0,
+							"description": "Pulso de seiva viva que cura você e aliados próximos em área.",
+							"icon": "",
+							"id": "brotar_seiva",
+							"mana": 18,
+							"name": "Brotar da Seiva",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 1,
+						"desc": "+8% Vida máxima e +6% Defesa por nível.",
+						"max_rank": 3,
+						"name": "Coração de Carvalho",
+						"tier": 3
+					},
+					{
+						"branch": 2,
+						"desc": "+5% Dano mágico por nível.",
+						"max_rank": 5,
+						"name": "Mente Selvagem",
+						"tier": 1
+					},
+					{
+						"branch": 2,
+						"desc": "Desbloqueia a skill ativa [Esporos da Fenda] + +6% Mana máxima e +3% Vel. ataque por nível.",
+						"max_rank": 5,
+						"name": "Fonte Verde",
+						"skill": {
+							"cooldown": 14.0,
+							"description": "Libera uma nuvem de esporos que causa dano mágico em área e deixa todos os inimigos lentos por 5 s.",
+							"icon": "",
+							"id": "esporos_fenda",
+							"mana": 16,
+							"name": "Esporos da Fenda",
+							"supreme": false
+						},
+						"tier": 2
+					},
+					{
+						"branch": 2,
+						"desc": "+8% poder das habilidades e +4% Crítico por nível.",
+						"max_rank": 3,
+						"name": "Eco da Fenda",
+						"tier": 3
+					}
+				]
+			},
+			"weapons": [
+				"Cajado"
+			]
+		},
+		{
 			"color": "#e0623c",
 			"id": "colosso",
 			"image": "img/classe_colosso.jpg",
