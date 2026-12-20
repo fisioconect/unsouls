@@ -1062,7 +1062,7 @@
 						"skill": {
 							"cooldown": 30.0,
 							"description": "[Suprema] Invoca uma debandada espectral de 6 feras que devastam uma grande área ao redor do alvo.",
-							"icon": "",
+							"icon": "img/hab/furia_mae_fera.jpg",
 							"id": "furia_mae_fera",
 							"mana": 32,
 							"name": "Fúria da Mãe-Fera",
@@ -1085,7 +1085,7 @@
 						"skill": {
 							"cooldown": 16.0,
 							"description": "Pulso de seiva viva que cura você e aliados próximos em área.",
-							"icon": "",
+							"icon": "img/hab/brotar_seiva.jpg",
 							"id": "brotar_seiva",
 							"mana": 18,
 							"name": "Brotar da Seiva",
@@ -1115,7 +1115,7 @@
 						"skill": {
 							"cooldown": 14.0,
 							"description": "Libera uma nuvem de esporos que causa dano mágico em área e deixa todos os inimigos lentos por 5 s.",
-							"icon": "",
+							"icon": "img/hab/esporos_fenda.jpg",
 							"id": "esporos_fenda",
 							"mana": 16,
 							"name": "Esporos da Fenda",

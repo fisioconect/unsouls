@@ -1,5 +1,14 @@
 # Balance Patches — Un-Souls
 
+## Balance Patch · v2.5.0-beta
+_20 de dezembro de 2026_
+
+### Habilidades de Buff & Maestria
+- [BUFF] **Vínculo Feroz (Druida):** ao subir o nível de Maestria (Nv 1 → 11), além do bônus de dano das feras, a **velocidade de ataque/movimento** (teto +65%) e a **cura nas feras** (teto 65%) agora também escalam com o nível da habilidade.
+- [AJUSTE] **Transparência na Tela de Habilidades:** todas as skills de buff, escudo, cura, invocação e marca agora exibem os **valores reais calculados** para o nível atual e a prévia exata do próximo nível.
+
+---
+
 ## Balance Patch · v1.9.0-beta
 _17 de dezembro de 2026_
 
