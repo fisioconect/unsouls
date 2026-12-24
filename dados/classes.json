@@ -1032,7 +1032,7 @@
 					"supreme": false
 				}
 			],
-			"stat_guide": "Priorize Mente (dano mágico do cajado e força das feras, que copiam o seu dano) e Vitalidade (as feras nascem com parte da sua vida).",
+			"stat_guide": "Priorize Mente (dano mágico da foice e força das feras, que copiam o seu dano) e Vitalidade (as feras nascem com parte da sua vida).",
 			"tree": {
 				"branches": [
 					"Matilha",
@@ -1133,7 +1133,7 @@
 				]
 			},
 			"weapons": [
-				"Cajado"
+				"Foice"
 			]
 		},
 		{
