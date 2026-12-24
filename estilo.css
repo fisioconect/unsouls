@@ -436,6 +436,10 @@ strong, b { color: #f0e6cf; font-weight: 600; }
 .tut-faq summary { padding: 13px 0; cursor: pointer; font-weight: 600; color: #f0e6cf; }
 .tut-faq summary::marker { color: var(--ouro); }
 .tut-faq details p { padding-left: 20px; color: var(--texto); }
+.regras .largura { max-width: 780px; }
+.regras h2 { font-family: var(--titulo); font-size: 22px; color: var(--ouro-claro); margin: 40px 0 10px; }
+.regras h2:first-child { margin-top: 0; }
+.regras li { margin-bottom: 8px; }
 .botoes-guia { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
 .guia-convite { display: grid; grid-template-columns: 1fr 1.15fr; gap: 44px; align-items: center; }
 .guia-convite .titulo { text-align: left; }
