@@ -73,12 +73,13 @@
 
   function showReleases(list) {
     var box = document.getElementById("novidades-lista");
-    var releases = list.filter(function (r) { return !r.draft; });
+    var releases = list.filter(function (r) { return !r.draft && r.tag_name !== "atualizacao"; });
     if (!releases.length) {
       box.innerHTML = '<p class="carregando">Nenhuma versão publicada ainda.</p>';
       return;
     }
-    var latest = releases[0];
+    // A mais nova pode ser só atualização automática (sem APK): os botões usam a última que tem arquivos.
+    var latest = releases.filter(function (r) { return r.assets.length; })[0] || releases[0];
     var assets = {};
     latest.assets.forEach(function (a) { assets[a.name] = a; });
 
@@ -96,7 +97,7 @@
     // Sem instalador nesta versão? O botão de PC baixa o .zip.
     if (!assets[FILES.instalador] && assets[FILES.zip]) setLink("instalador", assets[FILES.zip].browser_download_url);
 
-    var versionText = latest.name + " · " + dataBR(latest.published_at);
+    var versionText = releases[0].name + " · " + dataBR(releases[0].published_at);
     document.getElementById("capa-versao").textContent = "Versão atual: " + versionText;
     document.getElementById("baixar-versao").textContent =
       "Versão atual: " + versionText + ". Depois de instalado, o jogo se atualiza sozinho.";
