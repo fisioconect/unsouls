@@ -1,5 +1,28 @@
 # Balance Patches — Un-Souls
 
+## Balance Patch · v2.11.0-beta
+_28 de dezembro de 2026_
+
+### Arena da Maré
+- [AJUSTE] **Escalonamento por Onda:** além do aumento por minuto, a partir da Onda 5 cada onda vencida agora fortalece vida (+6%) e dano (+3,5%) dos monstros, evitando atropelos fáceis além da onda 100.
+- [AJUSTE] **Variedade de Monstros:** cada faixa de Renascimento agora conta com 6 a 8 monstros diferentes e até 3 elites rotativos a cada onda.
+- [NERF] **Saque e Economia na Maré:** monstros da Arena não derrubam mais equipamentos de conjunto de mundo aberto; chances de materiais/moldes reduzidas (com teto de 2 moldes por entrada), ouro por abate reduzido e bônus final com teto equilibrado.
+
+### Maestria (R6 Nv 100)
+- [NERF] **Velocidade de XP de Maestria:** XP necessária por ponto aumentada de `255.000` (+5%/ponto) para `3.200.000` (+14%/ponto), evitando completar dezenas de pontos em poucos minutos de jogo.
+
+### Conjuntos, Runas & Despertar Excelente
+- [BUFF] **Progressão de Conjuntos:** `Eclipse Soberano` calibrado para R2; reforçados os bônus de `Aster` (R0 Nv 35), `Margem` (R0 Nv 60), `Convergência` (R3 Nv 55, agora acima do Eclipse) e `Eco Selvagem` (R5 Nv 75) para acompanhar a evolução de nível e Renascimento.
+- [BUFF] **Equipamentos Excelentes:** itens Excelentes agora recebem +8% extra no atributo principal e bônus escalados por Renascimento, além de selo e cor próprios para se destacarem de itens normais.
+- [AJUSTE] **Despertar Excelente (Ferreira):** exclusivo para equipamentos `+15`, com 45% de chance de sucesso; se falhar, o item não quebra, mas cai para `+12`.
+- [AJUSTE] **Refino de Asas & Runas:** refino de Asas agora pede **Pluma Ressonante** (`4× Pena de Eco` + `5.000` ouro no Dorian); encaixe de runas restrito a **armas** e **peças de armadura** (asas e joias bloqueadas).
+
+### Chefes
+- [AJUSTE] **Orrûn, a Mãe-Fera:** fases ativadas (+8% dano aos 70% de vida; +15% dano e ataques 20% mais rápidos aos 35%).
+- [AJUSTE] **Arconte do Selo:** fases ativadas (zonas de perigo a cada 7 s aos 60% de vida; +25% dano e ataques 20% mais rápidos aos 30%).
+
+---
+
 ## Balance Patch · v2.5.0-beta
 _20 de dezembro de 2026_
 
