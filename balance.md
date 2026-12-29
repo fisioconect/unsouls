@@ -1,5 +1,19 @@
 # Balance Patches — Un-Souls
 
+## Balance Patch · v2.11.1-beta
+_29 de dezembro de 2026_
+
+### Progressão de Conjuntos & Comparativo
+- [BUFF] **Sets de Classe R4 e R5:** reforçados os conjuntos de classe R4 (+12%, ficando ~20% acima dos R3) e R5 (+22%, ficando ~40% acima dos R3 e ~18% acima dos R4), consolidando uma linha clara de evolução até o topo do jogo.
+- [AJUSTE] **Sets R0 (`Aster`, `Caldeira`, `Margem`):** atributos corrigidos para acompanharem a progressão de nível sem ficar atrás de conjuntos anteriores.
+- [AJUSTE] **Comparativo Base na Bolsa:** a linha `Sem refino/runas (base)` agora desconsidera tanto o refino quanto as runas do item equipado (indicando quantas runas ele tem), mostrando a força real do item novo.
+
+### Domesticação & Masmorras
+- [AJUSTE] **Apito de Osso (Druida):** teto de vida para domesticar subiu de 35% para 50%, alcance do apito subiu de 8 m para 12 m e a fera da missão fica sempre protegida em 1 de vida contra golpes do jogador até o apito ser usado.
+- [AJUSTE] **Fenda Escalonável & Toca da Ninhada:** coleta estendida e rápida do pet (`16 m` / `0,18 s`) estendida da Maré para todas as instâncias de masmorra.
+
+---
+
 ## Balance Patch · v2.11.0-beta
 _28 de dezembro de 2026_
 
