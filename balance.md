@@ -1,5 +1,16 @@
 # Balance Patches — Un-Souls
 
+## Balance Patch · v2.11.2-beta
+_29 de dezembro de 2026_
+
+### Sistema de Asas
+- [AJUSTE] **Exclusividade de Missão e Craft:** asas não dropam mais de monstros nem nas Fendas Escalonáveis.
+- [BUFF] **Asas do Trapaceiro (Nv 1 e Nv 2):** adicionados +16 DEF (Nv 1) e +28 DEF (Nv 2), que antes estavam zerados.
+- [BUFF] **Asas do Druida (Nv 1, Nv 2 e Mata Anciã):** adicionados +5%, +8% e +10% de Crítico para acompanhar as demais classes.
+- [BUFF] **Asas da Fênix Imortal (R5 universal):** reforçadas para 118 Dano, 126 Magia, 98 DEF, 1.200 HP, 450 Mana e 16% Crítico.
+
+---
+
 ## Balance Patch · v2.11.1-beta
 _29 de dezembro de 2026_
 
